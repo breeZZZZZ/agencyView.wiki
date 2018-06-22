@@ -59,7 +59,6 @@ id：用户id的hash值
 	id：用户id的hash值
 
 ### 返回的data说明
-
 total: 所有总计
 todayAdd: 所有今日新增
 yeaterdayAdd ： 所有昨日新增
@@ -79,7 +78,6 @@ underYeaterdayAdd ： 直属昨日新增
 	id：用户id的hash值
 
 ### 返回的data说明
-
 total: 所有总计
 todayAdd: 所有今日新增
 yeaterdayAdd ： 所有昨日新增
@@ -104,7 +102,6 @@ underYeaterdayAdd ： 直属昨日新增
 	seachEnd: 查找结束的日期时间，2018-01-12
 
 ### 返回的data说明
-
 name: 用户名
 createTime: 用户创建的时间，时间戳
 race: 代理分成比率, 不带百分号 
@@ -131,7 +128,6 @@ raceConfig：比例配置
 	seachEnd: 查找结束的日期时间，2018-01-12
 
 ### 返回的data说明, 数组
-
 name: 用户名
 playerType: 玩家类型
 lastLoginTime: 用户最后登陆的时间，时间戳
@@ -149,7 +145,6 @@ shui: 流水
 ### 返回的data说明, 数组
 proxyUser: 代理数据
 	(其中key 是 时间，value是数量)
-
 gameUser： 玩家数据
 	(其中key 是 时间，value是数量)
 
@@ -376,7 +371,6 @@ amountCashPerson： 提现范围
 	page:第几页
 
 ### 返回的data说明,
-
 	title: 题目
 	url: 链接
 
@@ -400,6 +394,7 @@ amountCashPerson： 提现范围
 			count:"", // 配置数量
 		}
 	]
+
 ### 返回的data说明,
 
 
@@ -453,7 +448,6 @@ amountCashPerson： 提现范围
 ### 传入参数说明
 	token：token码
 	id：用户id的hash值
-
 	agencyName: 代理名称
 
 ### 返回的data说明,
@@ -536,7 +530,6 @@ amountCashPerson： 提现范围
 	searchDateEnd: 查找结束时间
 
 ### 返回的data说明,
-
 	teamPlayerTotal: 团队玩家
 	playerSteam：玩家流水
 	list：[  代理信息
